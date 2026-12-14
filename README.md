@@ -24,8 +24,8 @@ standard library, and never touches the network.
 
 - https://x.com/yanethbal/status/2132312234739277854
 - https://x.com/yanethbal/status/2132327529558180349
-- https://x.com/yanethbal/status/2132342276152271292
-- https://x.com/yanethbal/status/2132357279215477192
+- https://x.com/yanethbal/status/2132359804077437083
+- https://x.com/yanethbal/status/2132360045577048412
 
 ## License
 
